@@ -1,0 +1,9 @@
+#
+# Copyright (C) 2025-2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Allow vendor_init to execute init.insmod.sh and load vendor kernel modules
+allow vendor_init mtk_insmod_exec:file rx_file_perms;
+allow vendor_init mtk_chipinfo_exec:file rx_file_perms;
+allow vendor_init self:capability sys_module;

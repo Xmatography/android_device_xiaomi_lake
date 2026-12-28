@@ -1,0 +1,9 @@
+#
+# System_ext properties for Xiaomi Redmi 14C / POCO C75 / Redmi A3 Pro (lake/pond)
+#
+
+# IMS / Telephony
+persist.dbg.ims_volte_enable=1
+persist.dbg.volte_avail_ovr=1
+persist.dbg.vt_avail_ovr=1
+persist.dbg.wfc_avail_ovr=1

@@ -1,0 +1,10 @@
+#
+# Copyright (C) 2025-2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type sysfs_xiaomi_touch, fs_type, sysfs_type;
+type sysfs_mtk_battery, fs_type, sysfs_type;
+type sysfs_mtk_disp, fs_type, sysfs_type;
+type mtk_insmod_exec, exec_type, vendor_file_type, file_type;
+type mtk_chipinfo_exec, exec_type, vendor_file_type, file_type;

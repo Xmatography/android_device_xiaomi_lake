@@ -1,0 +1,6 @@
+#
+# ODM properties for Xiaomi Redmi 14C / POCO C75 / Redmi A3 Pro (lake/pond)
+#
+
+# Default SKU fallback (overridden by vendor/build_${ro.boot.product.hardware.sku}.prop)
+ro.product.odm.marketname=Redmi 14C

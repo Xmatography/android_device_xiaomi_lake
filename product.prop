@@ -1,0 +1,16 @@
+#
+# Product properties for Xiaomi Redmi 14C / POCO C75 / Redmi A3 Pro (lake/pond)
+#
+
+# Dalvik / Runtime
+dalvik.vm.heaptargetutilization=0.75
+dalvik.vm.heapminfree=512k
+dalvik.vm.heapmaxfree=8m
+persist.sys.usap_pool_enabled=false
+persist.device_config.runtime_native.usap_pool_enabled=false
+
+# MediaTek
+ro.mtk_key_manager_support=1
+ro.mtk_cam_stereo_camera_support=1
+ro.cp_system_other_odex=1
+ro.control_privapp_permissions=enforce
